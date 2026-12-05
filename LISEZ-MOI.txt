@@ -1,0 +1,24 @@
+LES ESSAIMS SAVOYARDS / النحلة المغربية — Page de présentation
+
+FICHIERS
+- index.html : site bilingue français/arabe.
+- images/logo-reine-abeille.webp : logo fourni.
+- images/miel-arbousier.jpg : photo de produit fournie.
+
+CONTACT
+- Téléphone et WhatsApp : 06 02 77 89 91 (+212 602 77 99 11).
+
+PRODUITS AFFICHÉS
+- عسل المرونة / Miel d’arbousier (photo fournie)
+- عسل الليمون / Miel de citron
+- عسل الخزامى / Miel de lavande
+- عسل الكاليبتوس / Miel d’eucalyptus
+- عسل الزعتر / Miel de thym
+
+MODIFIER ET PUBLIER
+1. Ouvrir index.html dans Chrome.
+2. Cliquer sur « Modifier la page » pour changer les textes encadrés.
+3. Pour publier ou mettre à jour le site, téléverser tout le dossier (index.html ET dossier images) sur Netlify Drop : https://app.netlify.com/drop
+4. Conserver le dossier images à côté de index.html, sinon le logo et la photo ne s'afficheront pas.
+
+Note : seule la photo du miel d’arbousier a été fournie pour le moment. Les quatre autres produits ont des illustrations provisoires; leurs photos peuvent être ajoutées ultérieurement. Les tailles affichées sont des exemples modifiables et doivent être confirmées selon le stock réel.
