@@ -1,24 +1,22 @@
-LES ESSAIMS SAVOYARDS / النحلة المغربية — Page de présentation
+LES ESSAIMS SAVOYARDS / النحلة المغربية — نسخة محلية مع لوحة إدارة المنتجات
 
-FICHIERS
-- index.html : site bilingue français/arabe.
-- images/logo-reine-abeille.webp : logo fourni.
-- images/miel-arbousier.jpg : photo de produit fournie.
+التشغيل على Windows:
+1. فك الضغط عن ZIP كاملا داخل مجلد.
+2. تأكد من وجود Python على الجهاز.
+3. افتح الملف «تشغيل-الموقع-محليا.bat».
+4. سيفتح الموقع في المتصفح على http://localhost:8000 .
+5. لوحة الإدارة: http://localhost:8000/admin.html
 
-CONTACT
-- Téléphone et WhatsApp : 06 02 77 89 91 (+212 602 77 99 11).
+إدارة المنتجات:
+- أضف منتوجا أو عدّل الاسم والوصف بالعربية والفرنسية.
+- أضف الأحجام والثمن الاختياري وصورة من جهازك.
+- يمكنك حذف أي منتوج.
+- التعديلات تحفظ محليا في المتصفح نفسه (localStorage).
+- لتجهيز المنتجات للنشر، اضغط «تصدير المنتجات للنشر»، ثم استبدل products.json في مجلد الموقع بالملف الذي تم تنزيله.
+- عند تحديث المنتجات على الاستضافة، ارفع index.html وadmin.html وproducts.json ومجلد assets معا.
 
-PRODUITS AFFICHÉS
-- عسل المرونة / Miel d’arbousier (photo fournie)
-- عسل الليمون / Miel de citron
-- عسل الخزامى / Miel de lavande
-- عسل الكاليبتوس / Miel d’eucalyptus
-- عسل الزعتر / Miel de thym
-
-MODIFIER ET PUBLIER
-1. Ouvrir index.html dans Chrome.
-2. Cliquer sur « Modifier la page » pour changer les textes encadrés.
-3. Pour publier ou mettre à jour le site, téléverser tout le dossier (index.html ET dossier images) sur Netlify Drop : https://app.netlify.com/drop
-4. Conserver le dossier images à côté de index.html, sinon le logo et la photo ne s'afficheront pas.
-
-Note : seule la photo du miel d’arbousier a été fournie pour le moment. Les quatre autres produits ont des illustrations provisoires; leurs photos peuvent être ajoutées ultérieurement. Les tailles affichées sont des exemples modifiables et doivent être confirmées selon le stock réel.
+ملاحظات مهمة:
+- اللوحة الحالية مخصصة للإدارة المحلية على نفس الحاسوب والمتصفح. لا توجد قاعدة بيانات أو مصادقة خادمية. لا ترفع admin.html إلى موقع عام على الإنترنت باعتبارها لوحة محمية.
+- تغييرات localStorage لا تنتقل تلقائيا إلى زوار الموقع؛ يجب تصدير products.json وإعادة رفعه للنشر.
+- الصور المتوفرة فعليا استعملت لمنتوجات المرونة والخزامى والبرتقال. باقي الصور يمكن إضافتها من لوحة الإدارة.
+- الهاتف وواتساب في الموقع: 06 02 77 89 91.

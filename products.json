@@ -1,0 +1,71 @@
+[
+  {
+    "id": "arbousier",
+    "nameFr": "Miel d’arbousier",
+    "nameAr": "عسل المرونة",
+    "descFr": "Miel d’arbousier présenté dans son pot.",
+    "descAr": "عسل المرونة في عبوة أنيقة.",
+    "sizes": [
+      "1 kg"
+    ],
+    "price": "",
+    "image": "assets/miel-arbousier-scene.jpeg",
+    "emoji": "🍯"
+  },
+  {
+    "id": "lavande",
+    "nameFr": "Miel de lavande",
+    "nameAr": "عسل الخزامى",
+    "descFr": "Une variété délicate aux notes florales.",
+    "descAr": "عسل الخزامى بنكهة زهرية مميزة.",
+    "sizes": [
+      "1 kg"
+    ],
+    "price": "",
+    "image": "assets/miel-lavande.jpeg",
+    "emoji": "🌸"
+  },
+  {
+    "id": "oranger",
+    "nameFr": "Miel d’oranger",
+    "nameAr": "عسل البرتقال",
+    "descFr": "Miel d’oranger présenté dans son pot.",
+    "descAr": "عسل البرتقال في عبوة أنيقة.",
+    "sizes": [
+      "1 kg"
+    ],
+    "price": "",
+    "image": "assets/miel-oranger.jpeg",
+    "emoji": "🍊"
+  },
+  {
+    "id": "eucalyptus",
+    "nameFr": "Miel d’eucalyptus",
+    "nameAr": "عسل الكاليبتوس",
+    "descFr": "Disponible selon le stock.",
+    "descAr": "متوفر حسب المخزون.",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "price": "",
+    "image": "",
+    "emoji": "🌿"
+  },
+  {
+    "id": "thym",
+    "nameFr": "Miel de thym",
+    "nameAr": "عسل الزعتر",
+    "descFr": "Renseignez-vous sur les formats disponibles.",
+    "descAr": "استفسروا عن الأحجام المتوفرة.",
+    "sizes": [
+      "250 g",
+      "500 g",
+      "1 kg"
+    ],
+    "price": "",
+    "image": "",
+    "emoji": "🌱"
+  }
+]
